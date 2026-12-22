@@ -7,7 +7,7 @@ name: mudblazor-ci
 
 jobs:
   build:
-
+    name: build-generated-apps
     runs-on: ubuntu-latest
 
     steps:
